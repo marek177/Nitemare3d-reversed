@@ -1,4 +1,4 @@
-# Nitemare3D-Reversed — reconstruction v0.78
+# Nitemare3D-Reversed — reconstruction v0.78 / research v0.79
 
 **3 Nov 2026 RE instrumentation:** [function inventory CSV validator and unknown-code closure plan](docs/RE_NOV03_FUNCTION_CLOSURE_AND_TOOLING.md). New tests validate only the supplied-inventory tooling, not original-game function coverage.
 
@@ -11,6 +11,10 @@ For a starting point, see the [research consolidation](docs/RE_CONSOLIDATION_202
 ## v0.79 evidence reconciliation (20 Nov 2026)
 
 The [v0.79 November consolidation](docs/V079_20261120_EVIDENCE_CONSOLIDATION.md) records bounded CEDC findings alongside later NON-CODE, sprite, SAVE and GUARD research leads **without promoting undocumented observations to DEEP VERIFIED**. Its [JSON evidence addendum](research/v079_20261120_evidence.json), [metadata validator](tools/n3d_v079_addendum_audit.py), [regression tests](tests/test_n3d_v079_addendum_audit.py) and [CI](.github/workflows/v079-evidence-addendum.yml) are separate from original game-parity claims. This research addendum does not replace later renderer v0.80+ code.
+
+## v0.79 — Vanilla PASS 000–211 (1 Dec 2026)
+
+[Research addendum](research/vanilla-20261201/README.md) · [PASS register](research/vanilla-20261201/PASS_REGISTER_000_211.csv). Partial import: two Python scripts, six CSV evidence exports, documentation and a 212-entry register; 190 individual pass records remain unrecovered. No new production-engine changes or runtime parity claims.
 
 ## Latest update
 
