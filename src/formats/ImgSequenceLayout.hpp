@@ -13,7 +13,7 @@ inline constexpr std::size_t kImageIndexRegionEnd = 0x800;
 
 inline constexpr std::size_t kSequenceDefinitionBytes = 0x5A;
 inline constexpr std::size_t kSequenceDefinitionsPerBank = 0x100;
-inline constexpr std::size_t kLowSequenceBankOffset = 0x0008;
+inline constexpr std::size_t kLowSequenceBankOffset = kImageIndexRegionEnd;
 inline constexpr std::size_t kHighSequenceBankOffset =
     kLowSequenceBankOffset + kSequenceDefinitionsPerBank * kSequenceDefinitionBytes;
 inline constexpr std::size_t kHighSequenceBankEnd =
@@ -39,14 +39,14 @@ constexpr bool sequenceDefinitionOverlapsImageDirectories(SequenceBank bank,
     return begin < kImageIndexRegionEnd && end > 0;
 }
 
-static_assert(kHighSequenceBankOffset == 0x5A08);
-static_assert(kHighSequenceBankEnd == 0xB408);
-static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 1) == 0x0062);
-static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 23) == 0x081E);
-static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 0) == 0x5A08);
-static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 255) == 0xB3AE);
-static_assert(sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, 22));
-static_assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, 23));
+static_assert(kLowSequenceBankOffset == 0x0800);
+static_assert(kHighSequenceBankOffset == 0x6200);
+static_assert(kHighSequenceBankEnd == 0xBC00);
+static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 1) == 0x085A);
+static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 255) == 0x61A6);
+static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 0) == 0x6200);
+static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 255) == 0xBBA6);
+static_assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, 0));
 static_assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::HighSelector, 0));
 
 } // namespace n3d::img
