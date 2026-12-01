@@ -32,14 +32,18 @@ void writeSequence(std::vector<std::uint8_t>& bytes,
 int main() {
     using namespace n3d::img;
 
-    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 1) == 0x0062);
-    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 22) == 0x07C4);
-    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 23) == 0x081E);
-    static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 0) == 0x5A08);
-    static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 255) == 0xB3AE);
-    static_assert(sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, 22));
-    static_assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, 23));
-    static_assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::HighSelector, 0));
+    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 0) == 0x0800);
+    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 1) == 0x085A);
+    static_assert(sequenceDefinitionOffset(SequenceBank::LowSelector, 255) == 0x61A6);
+    static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 0) == 0x6200);
+    static_assert(sequenceDefinitionOffset(SequenceBank::HighSelector, 255) == 0xBBA6);
+    for (unsigned i = 0; i < 256; ++i) {
+        const auto id = static_cast<std::uint8_t>(i);
+        assert(sequenceDefinitionOffset(SequenceBank::LowSelector, id) == 0x800 + i * 90);
+        assert(sequenceDefinitionOffset(SequenceBank::HighSelector, id) == 0x6200 + i * 90);
+        assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::LowSelector, id));
+        assert(!sequenceDefinitionOverlapsImageDirectories(SequenceBank::HighSelector, id));
+    }
 
     constexpr std::size_t imageOffset = 0xBC00;
     std::vector<std::uint8_t> bytes(imageOffset + 11, 0);
@@ -52,8 +56,8 @@ int main() {
     bytes[imageOffset + 1] = 1;
     bytes[imageOffset + 10] = 0x7F;
 
-    writeSequence(bytes, sequenceDefinitionOffset(SequenceBank::LowSelector, 23), 300, 2, 1);
-    writeSequence(bytes, sequenceDefinitionOffset(SequenceBank::HighSelector, 0), 100, 3, 0);
+    writeSequence(bytes, 0x0800 + 23 * 90, 300, 2, 1);
+    writeSequence(bytes, 0x6200, 100, 3, 0);
 
     const auto path = std::filesystem::temp_directory_path() / "n3d_img_archive_layout_test.img";
     {
