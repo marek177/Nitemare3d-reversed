@@ -1,4 +1,4 @@
-# Vanilla PASS 000–211 — evidence import, 2026-12-01
+# v0.79 — Vanilla PASS 000–211 — evidence import, 2026-12-01
 
 This is a partial evidence import, not a claim that 212 passes have been verified. The expanded PASS 000–134 library archive contains 135 entries, of which 13 have partial material or a task and 122 lack individual records. The new register preserves that distinction and records later available artifacts.
 
