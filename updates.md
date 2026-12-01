@@ -4,6 +4,10 @@ Complete update text supplied on 2026-10-29. Original wording, links, evidence q
 
 [Project README](README.md)
 
+## v0.79 — Vanilla PASS 000–211 (1 Dec 2026)
+
+[Research addendum](research/vanilla-20261201/README.md) · [PASS register](research/vanilla-20261201/PASS_REGISTER_000_211.csv). Partial import: two Python scripts, six CSV evidence exports, documentation and a 212-entry register; 190 individual pass records remain unrecovered. No new production-engine changes or runtime parity claims.
+
 ## Contents
 
 - [22–24 Oct 2026 research consolidation](#update-001)
