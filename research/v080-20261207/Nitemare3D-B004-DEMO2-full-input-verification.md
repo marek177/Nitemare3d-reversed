@@ -1,0 +1,9 @@
+# DOS 2.0 DEMO.2 — kontrola pôvodných vstupov a logu
+
+Zdroj n3dfull.zip obsahuje n3dfull/N3D.EXE 74075 B SHA-256 32029326da3e9e356f5d17ca98e420dee178486f1384af8e7ccc662671c12511; n3dfull/DEMO.2 4198 B SHA-256 deb7fe959b6b1c9f0f7f4a793a40e0ef75873b436c715bd9f74d4ef965ac304d; n3dfull/MAP.2 82434 B SHA-256 938b7e79c9881eab71fdef4b7afa9b0482c870c808785f599a4ba52093d44756. Všetky sa zhodujú s deklarovanými vstupmi REPORT.md v Nitemare3D-B004-DEMO2-first-replay.zip (SHA-256 38b6436121405cd7521c2c8d543bff0a4ed5b56419d4e30f79ad5e44e7d8e5e1). Hash identity súborov nepreukazuje, že log vznikol práve z týchto kópií; dokladá identitu uvedených bajtov.
+
+Priložený verify.py bol spustený nad logom a presne zodpovedajúcimi vstupmi: PASS. Parsuje 524 záznamov DEMO.2 po 6-bajtovej hlavičke ako <HHI. V logu má prvý beh 495 súvislých čítaní vstupov. Posledné čítanie začína na offsete 3958 a obsahuje (0,0,4687); posledný záznam súboru na 4190 obsahuje (0,128,4884). Posledných 29 záznamov sa v tomto pozorovanom cykle nenačítalo. Log nekontroluje, či posledný načítaný vstup bol aj úplne spracovaný.
+
+Podľa parsovaného FILEWATCH sa pred prvým demom čítajú hlavičky MAP.1/MAP.2 a MAP.2 [514,8706); medzi prvým otvorením DEMO.2 a nasledujúcim opakovaným načítaním toho istého bloku nie je zaznamenané ďalšie čítanie mapy. Súborový observer nepreukazuje absenciu zmeny mapy vykonanej bez zachyteného čítania ani absenciu dynamických objektov. Originálna mapa má v banke 1 nula počiatočných tried 10h,17h a 18h. Snímky smrti a ďalší runtime trace v tomto kroku neboli premerané.
+
+Nález: neuzatvára sa dosiahnuteľnosť zásahu iných tried, no už nie je potrebné žiadať alebo hľadať pôvodné dlhé DEMO.2 pre tento audit. Predchádzajúca poznámka, že demo binár nie je dostupný, bola platná iba pre vtedajší balík, nie ako tvrdenie o všetkých dostupných zdrojoch. B004 ostáva OPEN.
