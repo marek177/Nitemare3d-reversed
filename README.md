@@ -1,4 +1,4 @@
-# Nitemare3D-Reversed — reconstruction v0.78 / research v0.79
+# Nitemare3D-Reversed — reconstruction v0.78 / research v0.80
 
 **3 Nov 2026 RE instrumentation:** [function inventory CSV validator and unknown-code closure plan](docs/RE_NOV03_FUNCTION_CLOSURE_AND_TOOLING.md). New tests validate only the supplied-inventory tooling, not original-game function coverage.
 
@@ -7,6 +7,10 @@ Nitemare3D-Reversed is an AI-assisted reverse-engineering research project and w
 **Project status:** full original-versus-reconstruction gameplay and pixel-perfect parity are **not verified**. The active 3-D renderer remains a diagnostic DDA preview; recovered original rendering components have bounded verification described in the research reports. Original game assets are excluded; use your own game files.
 
 For a starting point, see the [research consolidation](docs/RE_CONSOLIDATION_20261022_24_SK.md), [implementation acceptance matrix](docs/RE_IMPLEMENTATION_ACCEPTANCE_20261024_SK.md), [build instructions](#build) and [original data setup](#original-data). The latest update is below; the complete update history is in [updates.md](updates.md).
+
+## v0.80 research checkpoint — 7 Dec 2026
+
+[Vanilla research consolidation](research/v080-20261207/README.md): certification scripts/results, DEMO trace exports, original DOS MAP.2 collision, doors, teleport and route-conflict evidence. 30 imported artifacts plus index; production reconstruction and original-game parity status unchanged.
 
 ## v0.79 evidence reconciliation (20 Nov 2026)
 
