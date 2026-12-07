@@ -19,3 +19,7 @@ Static models and diagnostic checks must not silently change original collision,
 ## Certification census addendum
 
 PASS 3: 10,900 raw opcode candidates, 11 segment-impossible hits reported; not a decoded CFG. PASS 6: 100 raw indirect FAR CALL candidates, 39 linearly decoded; 90 raw indirect FAR JMP candidates, 3 linearly decoded. These are candidate counts, not verified reachability or function counts. Original analyses were not rerun in this import.
+
+## Derived registers — certification passes 2–6
+
+All five source JSONs share image SHA-256 e2efde70af9637fb233bcf4a8cb1cec736ffd81fa90998cc47834b3f54f1f297. Derived CSVs: [42 indirect FAR candidates](CFG_FAR_CANDIDATES.csv), [15 unknown intervals / 89 bytes](NONCODE_UNKNOWN_INTERVALS.csv), [five branch candidate reconciliations](CFG_BRANCH_RECONCILIATION.csv), and [27 band/opcode count rows](OPCODE_CENSUS_BY_BAND.csv). All preserve source limitations. PASS 5 disproves the wrap target from the known direct FAR entry at IMG:4C7E, not all possible computed entries. No original runtime, global CFG, function-boundary or semantic coverage claims added. These are local derived registers, not replacements for the master knowledge base.
