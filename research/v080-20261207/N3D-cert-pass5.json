@@ -1,0 +1,45 @@
+{
+  "image_sha256": "e2efde70af9637fb233bcf4a8cb1cec736ffd81fa90998cc47834b3f54f1f297",
+  "function": [
+    "0xd096",
+    "0xd12b"
+  ],
+  "relocation_pair_hits": [
+    {
+      "site": "0x4c7e",
+      "relocation": "0x4c81",
+      "segment": "0xc7d",
+      "offset": "0x8c6",
+      "target": "0xd096",
+      "opcode": "0x9a"
+    }
+  ],
+  "instruction_count_linear": 62,
+  "control_transfers": [
+    "d0ae:\t75 06                \tjne    0xd0b6",
+    "d0b3:\teb 47                \tjmp    0xd0fc",
+    "d0d0:\t7d 07                \tjge    0xd0d9",
+    "d0f1:\t7d 09                \tjge    0xd0fc",
+    "d0fa:\t7c ed                \tjl     0xd0e9",
+    "d100:\t7d 16                \tjge    0xd118",
+    "d106:\t7c 0a                \tjl     0xd112",
+    "d111:\tcb                   \tretf",
+    "d115:\teb 0a                \tjmp    0xd121",
+    "d11c:\t7e 07                \tjle    0xd125",
+    "d12a:\tcb                   \tretf"
+  ],
+  "known_entry": {
+    "cs_relative": "0xc7d",
+    "ip_at_branch": "0x92a",
+    "next_ip": "0x92c",
+    "displacement": -19,
+    "target_ip": "0x919",
+    "target_img": "0xd0e9"
+  },
+  "alias_required_for_false_target": [
+    "0xd0f"
+  ],
+  "alias_relocation_count": 0,
+  "status": "known direct FAR entry path disproves wrap; alternate computed entry remains unresolved",
+  "limitations": "linear local decode; no exhaustive global indirect CFG, runtime stack integrity, 20-bit physical wrap or interrupt proof; no registry changes"
+}
