@@ -1,0 +1,9 @@
+# DOS MAP.2 — konflikt v predpovedanej trase ku kľúču
+
+Predchádzajúca správa Nitemare3D-B004-MAP2-class2E-hit-route.md uvádza štart (56,2), 4-smerový pohyb a dosiahnutie (32,25) po 32 krokoch po povolení bunky (42,13). V týchto predpokladoch 32 krokov nie je možné: Manhattanova vzdialenosť od (56,2) po (32,25) je |56−32|+|2−25| = 47. Každý kolmý krok zníži vzdialenosť najviac o 1. Predchádzajúci údaj 32 preto nie je platnou dĺžkou takej trasy.
+
+Nezávislý BFS na MAP.2 SHA-256 938b7e79c9881eab71fdef4b7afa9b0482c870c808785f599a4ba52093d44756 s triedou 44h, individuálne povolenými bunkami (57,2) a (42,13), štartom (56,2) a ignorovanými objektmi má 138 dostupných buniek, zhodne s predchádzajúcou správou, no (32,25) dosiahnutá nie je. Samotná bunka (42,13) je dostupná po 31 krokoch; najbližšia dostupná bunka ku kľúču má Manhattanovu vzdialenosť 9. Objekty na kľúči a susedoch boli overené: kľúč (32,25) stena CCh/trieda 44h, objekt 07h/2Fh; (33,25) stena CCh/44h, objekt 12h/33h; (32,26) stena CCh/44h, objekt 92h/0Bh. Tento model všetky objekty ignoruje.
+
+Ďalšie individuálne povolené bunky reprodukujú pôvodné veľkosti oblastí: (43,13)=73, (47,11)=93, (48,11)=93; v žiadnom prípade sa cieľ nedosiahol. Presná príčina rozporu v predchádzajúcom texte nie je známa (nie je dostupný jeho skript ani trasa). Nemôžeme vylúčiť iný cieľ, chybnú interpretáciu vzdialenosti alebo dodatočnú interakciu. Model nepokrýva teleporty, ďalšie odstránenie stien či dynamický pohyb, takže nevylučuje existenciu reálnej cesty k modrému kľúču.
+
+Klasifikácia: tvrdenie o 32 kolmých krokoch od (56,2) na (32,25) je REFUTED matematickým dolným limitom; dosiahnuteľnosť v reprodukovanom modeli pre samotné (42,13) je negatívna; celková reálna dosiahnuteľnosť je OPEN. Žiadny runtime test sa nekonal. B004 ostáva OPEN.
