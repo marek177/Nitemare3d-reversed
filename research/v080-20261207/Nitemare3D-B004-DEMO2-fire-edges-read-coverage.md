@@ -1,0 +1,7 @@
+# DOS 2.0 DEMO.2 — vstupy so streľbou v načítanej časti prvého prehratia
+
+Pôvodný DEMO.2 SHA-256 deb7fe959b6b1c9f0f7f4a793a40e0ef75873b436c715bd9f74d4ef965ac304d z n3dfull.zip, 4198 bajtov. Po 6-bajtovej hlavičke 524 záznamov <HHI podľa priloženého verifikátora Nitemare3D-B004-DEMO2-first-replay.zip. CSV fire-inputs.csv z B004-wand-demo-input-coverage.zip používa 1-based čísla záznamov; všetkých 85 riadkov DEMO.2 má správny buttons a clock voči tomuto DEMO.2 pri odpočte 1. Pri indexovaní od 0 nesedí žiaden riadok.
+
+V pôvodnom DEMO.2 je bit 80h nastavený v 107 z 524 záznamov. Riadky fire-inputs uvádzajú 85 nábežných hrán tohto bitu, nie 85 všetkých záznamov s nastaveným bitom. Z 495 záznamov, ktoré FILEWATCH v skoršom prvom cykle zaznamenal ako načítané, obsahuje 94 záznamov nastavený bit a 79 nábežných hrán. Zostávajúcich 29 nenačítaných záznamov obsahuje 13 záznamov s bitom a 6 nábežných hrán, na 1-based indexoch/clock 496/4689, 501/4726, 506/4737, 510/4774, 522/4859 a 524/4884. Hrany boli určené vzhľadom na bezprostredne predchádzajúci záznam celého súboru.
+
+Dôkazová hranica: čítanie záznamu nepreukazuje spracovanie, účinné stlačenie, konkrétnu zbraň, spotrebu munície ani zásah. V balíku s logom nie je samotná hra a demo, ale hashy deklarované v správe zodpovedajú dostupnému n3dfull.zip a overovač logu predtým prešiel. Nezaznamenané súbory na konci prvého cyklu sa môžu prečítať v inom prehratí, ak sa jeho priebeh zmení. B004 ostáva OPEN.
