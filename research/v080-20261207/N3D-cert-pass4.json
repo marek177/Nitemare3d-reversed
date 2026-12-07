@@ -1,0 +1,40 @@
+{
+  "image_sha256": "e2efde70af9637fb233bcf4a8cb1cec736ffd81fa90998cc47834b3f54f1f297",
+  "method": "original EXEPACK expansion, objdump i8086 local instruction windows, relocation checks",
+  "candidates": [
+    {
+      "source": "0xd0fa",
+      "bytes": "7ced",
+      "normal_target": "0xd0e9",
+      "wrap_target": "0x1d0e9",
+      "required_cs": "0xd0f",
+      "relocation_value_occurrences": 0,
+      "raw_far_opcode_hits": [],
+      "status": "conditional alias unresolved"
+    },
+    {
+      "source": "0x10b9d",
+      "containing_instruction": "0x10b9c",
+      "bytes": "837eec40",
+      "status": "operand byte under local decode"
+    },
+    {
+      "source": "0x1d0c6",
+      "relocated": true,
+      "word": "0x2771",
+      "status": "data"
+    },
+    {
+      "source": "0x21ec0",
+      "relocated": true,
+      "word": "0x2771",
+      "status": "data"
+    },
+    {
+      "source": "0x27822",
+      "context": "d\u0000No objects of class %d ",
+      "status": "ASCII data"
+    }
+  ],
+  "limitations": "Local decoding is not exhaustive CFG; computed CS and alternate entry not ruled out; no registry promotion."
+}
