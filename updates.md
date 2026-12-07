@@ -8,6 +8,10 @@ Complete update text supplied on 2026-10-29. Original wording, links, evidence q
 
 [Research addendum](research/vanilla-20261201/README.md) · [PASS register](research/vanilla-20261201/PASS_REGISTER_000_211.csv). Partial import: two Python scripts, six CSV evidence exports, documentation and a 212-entry register; 190 individual pass records remain unrecovered. No new production-engine changes or runtime parity claims.
 
+## v0.80 research checkpoint — 7 Dec 2026
+
+[Vanilla research consolidation](research/v080-20261207/README.md): certification scripts/results, DEMO trace exports, original DOS MAP.2 collision, doors, teleport and route-conflict evidence. 30 imported artifacts plus index; production reconstruction and original-game parity status unchanged.
+
 ## Contents
 
 - [22–24 Oct 2026 research consolidation](#update-001)
