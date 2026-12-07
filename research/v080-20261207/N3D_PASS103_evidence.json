@@ -1,0 +1,23 @@
+{
+  "pass": "PASS103",
+  "date": "2026-11-08",
+  "build": "DOS_2.0",
+  "image_sha256": "e2efde70af9637fb233bcf4a8cb1cec736ffd81fa90998cc47834b3f54f1f297",
+  "confirmed": {
+    "xms_probe": "0768:0787 INT 2F AX=4300",
+    "xms_entry_acquire": "0768:0790 INT 2F AX=4310",
+    "xms_pointer": "DS:350E/3510 = ES:BX",
+    "xms_move": "0768:07FE AH=0B, call far ES:[350E]",
+    "xms_move_block": "0768:0350, ES:0200..020F",
+    "disk_read_wrapper": "0277:008A",
+    "descriptor_stride_bytes": 6,
+    "cache_slots": 4
+  },
+  "unresolved": [
+    "source XMS handle allocation",
+    "sound id bounds",
+    "full runtime",
+    "Win16 comparison",
+    "length rounding arithmetic"
+  ]
+}
