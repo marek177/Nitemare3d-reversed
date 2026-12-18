@@ -1,0 +1,52 @@
+{
+  "image_sha256": "e2efde70af9637fb233bcf4a8cb1cec736ffd81fa90998cc47834b3f54f1f297",
+  "instruction_and_text_checks": 7,
+  "relocated_calls": [
+    {
+      "img": "0xec6c",
+      "segment": "0xfba",
+      "offset": "0xc",
+      "target": "0xfbac"
+    },
+    {
+      "img": "0xfbaf",
+      "segment": "0x476",
+      "offset": "0x192",
+      "target": "0x48f2"
+    },
+    {
+      "img": "0xfbbb",
+      "segment": "0x11ee",
+      "offset": "0x285a",
+      "target": "0x1473a"
+    },
+    {
+      "img": "0xfbc5",
+      "segment": "0x11ee",
+      "offset": "0x7e0",
+      "target": "0x126c0"
+    },
+    {
+      "img": "0xfbce",
+      "segment": "0x11ee",
+      "offset": "0x1eb",
+      "target": "0x120cb"
+    },
+    {
+      "img": "0x12125",
+      "segment": "0x11ee",
+      "offset": "0x2ea",
+      "target": "0x121ca"
+    }
+  ],
+  "exit_status_argument": 1,
+  "exit_service": "INT 21h AH=4Ch at IMG:1214Ch",
+  "exit_mode": "CX=0 at 120CE; saved CX restored into AX at 12142",
+  "conditional_noreturn": true,
+  "limitations": [
+    "Assumes conforming DOS termination service, returning cleanup callbacks, intact stack and preserved segment state",
+    "Other exit entry points have different CX modes; RETF exists at 12151",
+    "No new runtime trace or exhaustive callback side-effect proof",
+    "No promotion of 24 menu bytes or change to canonical registry"
+  ]
+}
