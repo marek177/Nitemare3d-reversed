@@ -37,3 +37,7 @@ Conditional disjointness is not a proof over all entry paths. The unresolved gro
 - Next: prove the 13 unresolved REP records with caller/segment/count/direction provenance; reconcile save/editor assumptions with physical USER.SAV evidence before promoting status.
 
 Source files: N3D-cert-pass8.json (saved version 0), N3D-cert-pass9.json (version 1), metrics.json (version 181), evidence.csv (version 10), rep_write_audit.csv (version 15). The full instruction inventory and external game-source archive were not imported or assessed.
+
+## REP follow-up — 19 Dec 2026
+
+[Original-image audit of all 13 frontier entries](REP_REVIEW_20261219.md) · [13-row status delta](REP_REVIEW_13.csv) · [new verification metrics](rep_review_metrics.json). Exact expanded-image hash and every REP opcode checked. Four conditional promotions on enumerated direct-call paths; derived frontier 62 conditional / 9 unresolved out of 71. Historical counts above are intentionally preserved. No new L6 or runtime parity claim.
