@@ -8,6 +8,10 @@ Nitemare3D-Reversed is an AI-assisted reverse-engineering research project and w
 
 For a starting point, see the [research consolidation](docs/RE_CONSOLIDATION_20261022_24_SK.md), [implementation acceptance matrix](docs/RE_IMPLEMENTATION_ACCEPTANCE_20261024_SK.md), [build instructions](#build) and [original data setup](#original-data). The latest update is below; the complete update history is in [updates.md](updates.md).
 
+## v0.80 research checkpoint — 19 Dec 2026
+
+[Certification and instruction-audit consolidation](research/v080-20261219/README.md): PASS 8–9, instruction-audit metrics (423 evidence rows, 301 marked new), and 71 REP-write records (58 conditional, 13 unresolved). No new L6 verifications, runtime parity claims, original assets or production-engine changes.
+
 ## v0.80 research checkpoint — 7 Dec 2026
 
 [Vanilla research consolidation](research/v080-20261207/README.md): certification scripts/results, DEMO trace exports, original DOS MAP.2 collision, doors, teleport and route-conflict evidence. 30 imported artifacts plus index; production reconstruction and original-game parity status unchanged.
