@@ -65,10 +65,6 @@ def audit(data):
     totals = {status: 0 for status in sorted(STATUSES)}
     for start, end, status, _ in entries:
         totals[status] += end - start
-    union = 0
-    for start, end, _, _ in entries:
-        union += max(0, end - max(start, union))
-        # Ranges are sorted but not necessarily contiguous. Track actual merged end separately below.
     cursor = 0
     gaps = []
     for start, end, _, _ in entries:
