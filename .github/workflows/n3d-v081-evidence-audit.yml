@@ -1,0 +1,26 @@
+name: N3D v0.81 evidence ledger audit
+on:
+  push:
+    paths:
+      - 'tools/n3d_v081_evidence_ledger_audit.py'
+      - 'tests/test_n3d_v081_evidence_ledger_audit.py'
+      - 'research/v081-20261226/**'
+      - '.github/workflows/n3d-v081-evidence-audit.yml'
+  pull_request:
+    paths:
+      - 'tools/n3d_v081_evidence_ledger_audit.py'
+      - 'tests/test_n3d_v081_evidence_ledger_audit.py'
+      - 'research/v081-20261226/**'
+      - '.github/workflows/n3d-v081-evidence-audit.yml'
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Synthetic regression tests
+        run: python3 -m unittest discover -s tests -p 'test_n3d_v081_evidence_ledger_audit.py' -v
+      - name: Validate example ledger
+        run: python3 tools/n3d_v081_evidence_ledger_audit.py research/v081-20261226/example_ledger.json
