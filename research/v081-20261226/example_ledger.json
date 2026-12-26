@@ -1,0 +1,30 @@
+{
+  "image_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "image_bytes": 16,
+  "intervals": [
+    {
+      "start": 0,
+      "end": 4,
+      "status": "PARTIAL",
+      "kind": "CODE",
+      "evidence": [
+        "synthetic:disasm"
+      ],
+      "blockers": [
+        "indirect entry unresolved"
+      ]
+    },
+    {
+      "start": 4,
+      "end": 16,
+      "status": "CLASSIFIED",
+      "kind": "DATA",
+      "evidence": [
+        "synthetic:layout"
+      ],
+      "blockers": [
+        "readers not audited"
+      ]
+    }
+  ]
+}
