@@ -1,4 +1,6 @@
-# Nitemare3D-Reversed — reconstruction v0.78 / research v0.80
+# Nitemare3D-Reversed — reconstruction v0.78 / research v0.81
+
+**26 Dec 2026 — research v0.81:** [Evidence closure checkpoint, REP review, UNKNOWN/PARTIAL priorities and B092 original-runtime blocker](research/v081-20261226/README.md); [machine-readable status](research/v081-20261226/status.json); [evidence interval validator](tools/n3d_v081_evidence_ledger_audit.py) and [tests](tests/test_n3d_v081_evidence_ledger_audit.py). No DEEP VERIFIED promotion or original-vs-remake parity claim. Original gameplay code unchanged; PE32 paused, Daybreak skipped.
 
 **3 Nov 2026 RE instrumentation:** [function inventory CSV validator and unknown-code closure plan](docs/RE_NOV03_FUNCTION_CLOSURE_AND_TOOLING.md). New tests validate only the supplied-inventory tooling, not original-game function coverage.
 
